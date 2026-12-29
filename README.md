@@ -9,7 +9,7 @@ Site estático em um único `index.html` (HTML, CSS e JavaScript), com:
 - Apresentação e botão para baixar o currículo em PDF
 - Seção “Sobre mim”
 - Projetos em destaque: Nexum, Gerenciador de Biblioteca Pessoal e Concert Tech
-- Skills: Java, JavaScript/Node.js, React Native, Spring Boot, MySQL, PostgreSQL, MongoDB, Excel avançado e inglês básico
+- Skills: Java, Spring Boot e SQL (MySQL e PostgreSQL), JavaScript/Node.js, React Native, MongoDB, Excel avançado e inglês básico
 - Experiência e formação
 - Contato por e-mail, GitHub e LinkedIn
 - Alternância de idioma PT/EN e tema claro/escuro
